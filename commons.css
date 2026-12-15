@@ -222,7 +222,7 @@ body::before {
 .project-grid {
     height: 100%;
     width: 100%;
-    overflow: auto;
+    overflow: scroll;
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 6px;
@@ -241,6 +241,12 @@ body::before {
     background-size: cover;
     background-repeat: no-repeat;
     align-content: end;
+    transition: .2s ease-in-out;
+}
+
+.project-card:hover {
+    transform: scale(1.1);
+    transition: .2s ease-in-out;
 }
 
 .project-card-about {
